@@ -1,0 +1,3 @@
+primero que nada tenemos el comando echo el cual
+manda el mensaje “alias code=codium” a la salida estándar pero al encontrarnos con >> que es un redireccionador que nos apunta a un archivo y al ser doble este tiene la facultad de añadir al final, osea que >> redirige la salida estandard que teníamos y la va a añadir al final del archivo .bashrc sin sobreescribir. 
+.bashrc es un script de configuración que esta situada en nuestra carpeta personal y se ejecuta cada que abres una terminal pero como se le añadió lo de “alias code=codium” lo que va a hacer tambien es que al nosotros escribir code se va a ejecutar el comando codium.

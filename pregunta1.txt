@@ -1,0 +1,7 @@
+Bueno como lo vimos en clase lo que hace cd es que se mueve entre carpetas y /etc es un directorio en linux que almacena muchos de los archivos de configuración del sistema, programas y servicios que están instalados, entonces juntando estos dos lo que pasa es que en la terminal es que dejamos de estar en nuestra carpeta de inicio/personal para situarnos en el directorio /etc. 
+
+; lo que nos dice es que va a ejecutar primero lo que está a la izquierda y sin importar si pudo o no llevarlo a cabo ejecuta lo que tiene a su derecha 
+
+ls lo que hace es listarnos lo que hay dentro del directorio /etc
+
+el pipe |  conecta la salida de un comando a la entrada de otro, en este caso lo que hace es tomar lo que nos listo ls y se lo da al grep como si fuera un txt para que lo pueda analizar y buscar patrones de texto que en este caso la palabra clave que nos dieron fue cron, entonces lo que pasa es que en la terminal se nos muestra las líneas que tienen la palabra cron.
